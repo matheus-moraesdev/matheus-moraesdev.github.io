@@ -1,57 +1,112 @@
-.tabela-conhecimentos{
-    width: 100%;
-    border: 5px solid #123a63;
-
-    border-collapse: collapse;
-    background-color: white;
+.secao-sobre {
+    padding: 70px 0;
 }
 
-.tabela-conhecimentos caption{
-    margin-bottom: 10px;
-    font-weight: bold;
+.destaque {
+    color: #287bdb;
+    font-size: 16px;
+    letter-spacing: 2px;
+}
+
+.secao-sobre h1 {
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+.secao-sobre h1 span {
+    color: #287bdb;
+}
+
+.secao-sobre p {
+    color: #a5a5a5;
+    line-height: 2;
+    font-size: 19px;
+}
+
+.linha {
+    width: 60px;
+    height: 4px;
+    background-color: #287bdb;
+    margin-bottom: 35px;
+}
+
+
+/* CITAÇÃO */
+
+.citacao {
+    background-color: #101a29;
+    border-left: 4px solid #287bdb;
+    padding: 30px;
+    margin: 40px 0 20px;
+    color: #ffffff;
+    font-size: 19px;
+    font-style: italic;
+    line-height: 1.8;
+}
+
+.secao-sobre .autor {
+    color: #888888;
+    font-size: 17px;
+}
+
+.autor cite {
+    color: #70aaff;
+}
+
+
+/* CONHECIMENTOS */
+
+.secao-conhecimentos {
+    padding: 60px 0 80px;
+}
+
+.secao-conhecimentos h2 {
+    font-size: 34px;
+    margin: 20px 0;
+}
+
+.tabela-conhecimentos {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #101010;
+    margin-top: 30px;
+}
+
+.tabela-conhecimentos caption {
+    color: #a5a5a5;
+    padding: 20px;
     text-align: left;
+    font-size: 17px;
 }
 
 .tabela-conhecimentos th,
-.tabela-conhecimentos td{
-    border: 1px solid black;
-    padding: 6px;
+.tabela-conhecimentos td {
+    border: 1px solid #1c3555;
+    padding: 22px;
     text-align: left;
+    font-size: 17px;
 }
 
-.rodape-sobre{
-     margin-top: 40px;
-    padding: 25px;
-    background-color:#d8e8e8;
-    text-align: center;
+.tabela-conhecimentos thead {
+    background-color: #101a29;
+    color: #70aaff;
 }
 
-.rodape-sobre address{
-     font-style: normal
+.tabela-conhecimentos tbody th {
+    color: #70aaff;
 }
 
-.rodape-sobre a{
-    text-decoration: none;
-    color: #123a63;
+.tabela-conhecimentos tbody td {
+    color: #bdbdbd;
 }
 
-.rodape-sobre p{
-    color: #123a63;
+.tabela-conhecimentos tbody tr:hover {
+    background-color: #142238;
+    transition: 0.4s;
 }
 
-.tabela-conhecimentos thead{
-    background-color: #bedaff;
-}
-
-.tabela-conhecimentos tfoot{
-     background-color: #d8e8e8;
-}
-
-.secao{
-    margin: 72px 0;
-    padding: 25px;
-
-    background-color: white;
-    border: 1px solid #dbe2ea;
-    border-radius: 8px;
+.tabela-conhecimentos tfoot {
+    background-color: #0b0e14;
+    color: #888888;
+    font-size: 16px;
 }
