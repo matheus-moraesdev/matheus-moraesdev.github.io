@@ -4,8 +4,8 @@ Este projeto é um portfólio pessoal desenvolvido para apresentar um pouco sobr
 
 ## Tecnologias utilizadas
 
-- **HTML5:** utilizado para estruturar as páginas do site, organizando textos, imagens, links, formulários e outros elementos.
-- **CSS3:** responsável pela aparência visual do site, incluindo cores, fontes, espaçamentos, posicionamento dos elementos e efeitos visuais.
+- **HTML:** utilizado para estruturar as páginas do site, organizando textos, imagens, links, formulários e outros elementos.
+- **CSS:** responsável pela aparência visual do site, incluindo cores, fontes, espaçamentos, posicionamento dos elementos e efeitos visuais.
 - **Bootstrap:** utilizado para auxiliar na estilização de alguns elementos, proporcionando uma apresentação mais organizada.
 
 ## Estrutura do site
