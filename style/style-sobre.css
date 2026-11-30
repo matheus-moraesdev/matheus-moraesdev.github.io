@@ -30,9 +30,6 @@
     margin-bottom: 35px;
 }
 
-
-/* CITAÇÃO */
-
 .citacao {
     background-color: #101a29;
     border-left: 4px solid #287bdb;
@@ -52,9 +49,6 @@
 .autor cite {
     color: #70aaff;
 }
-
-
-/* CONHECIMENTOS */
 
 .secao-conhecimentos {
     padding: 60px 0 80px;

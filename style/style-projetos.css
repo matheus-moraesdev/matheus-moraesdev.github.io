@@ -1,33 +1,67 @@
-.secao{
-    margin: 72px 0;
+.secao {
+    padding: 60px 0;
+}
+
+.secao h2 {
+    color: white;
+    font-size: 36px;
+    margin-bottom: 35px;
+}
+
+.projeto-card {
+    background-color: #101a29;
+    border: 1px solid #1c3555;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.projeto-card h3 {
+    color: #70aaff;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.projeto-card p {
+    color: #bdbdbd;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.projeto-card:hover {
+    border-color: #287bdb;
+}
+
+.projeto-card details {
+    color: #bdbdbd;
+    font-size: 17px;
+    margin-top: 20px;
+}
+
+.projeto-card summary {
+    color: #70aaff;
+    cursor: pointer;
+    padding: 10px 0;
+}
+
+.projeto-card ul {
+    padding-left: 25px;
+    line-height: 2;
+}
+
+.projeto-card li {
+    color: #bdbdbd;
+}
+
+.codigo {
+    display: block;
+    background-color: #0b0e14;
+    border: 1px solid #1c3555;
+    border-radius: 8px;
     padding: 25px;
-
-    background-color: white;
-    border: 1px solid #dbe2ea;
-    border-radius: 8px;
-}
-
-.projeto-card{
-    margin-bottom: 18px;
-    padding: 20px;
-
-    background-color: #f8fafc;
-
-    border: 1px solid #cdb5e1;
-    border-radius: 8px;
-}
-
-.codigo{
-   overflow-x: auto;
-   
-    padding: 15px;
-
-    background-color: #111827;
-    color: #e5e7eb;
-
-    border-radius: 6px;
-}
-
-.code pre{
-    font-family: Consolas;
+    color: #70aaff;
+    font-size: 16px;
+    overflow-x: auto;
 }
