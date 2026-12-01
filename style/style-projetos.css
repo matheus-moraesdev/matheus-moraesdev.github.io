@@ -121,3 +121,10 @@
     background-color: #16a34a;
     transition: 0.5s;
 }
+
+.projeto-card:hover{
+    transform: translateY(-5%);
+    transition: 0.5s;
+    border-radius: 30px;
+    border-color: #22c55e;
+}
