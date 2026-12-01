@@ -4,15 +4,10 @@
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
-
 body {
     background-color: #080808;
     color: white;
-    font-family: 'Inter', Arial, sans-serif;
-    overflow-x: hidden;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .container {
@@ -21,29 +16,10 @@ body {
 }
 
 .topo {
-    width: 100%;
-    padding: 25px 0;
     background-color: #080808;
     border-bottom: 1px solid #164d2b;
-    position: relative;
-    z-index: 2;
-}
-
-.topo .container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.logo {
-    color: white;
-    font-size: 30px;
-    font-weight: 800;
-    text-decoration: none;
-}
-
-.logo span {
-    color: #16a34a;
+    padding: 25px 0;
+    text-align: center;
 }
 
 .topo p {
@@ -53,100 +29,70 @@ body {
 }
 
 .principal {
-    min-height: 85vh;
+    min-height: 600px;
     display: flex;
     align-items: center;
+    justify-content: center;
     position: relative;
-    overflow: hidden;
     padding: 80px 7.5%;
-    background: linear-gradient(
-        110deg,
-        #080808 0%,
-        #0b100d 55%,
-        #14251b 100%
-    );
+    background: linear-gradient(110deg, #080808, #0b100d, #14251b);
 }
 
 .conteudo {
-    width: 60%;
-    position: relative;
-    z-index: 1;
+    width: 100%;
+    text-align: center;
 }
 
 .etiqueta {
-    display: inline-flex;
-    align-items: center;
-    gap: 12px;
     color: #4ade80;
     font-size: 12px;
     letter-spacing: 3px;
     border: 1px solid #164d2b;
     padding: 12px 18px;
-    border-radius: 30px;
-    margin-bottom: 35px;
-}
-
-.ponto {
-    width: 8px;
-    height: 8px;
-    background-color: #16a34a;
-    border-radius: 50%;
-    box-shadow: 0 0 12px #16a34a;
+    display: inline-block;
+    margin-bottom: 30px;
 }
 
 .conteudo h1 {
-    font-size: 75px;
-    line-height: 1.1;
-    font-weight: 800;
-    letter-spacing: -4px;
-    margin-bottom: 30px;
+    font-size: 65px;
+    margin-bottom: 25px;
 }
 
 .conteudo h1 span {
     color: #16a34a;
-    text-shadow: 0 0 35px #16a34a55;
 }
 
 .descricao {
-    max-width: 570px;
+    max-width: 550px;
+    margin: 0 auto 35px auto;
     color: #a5a5a5;
-    font-size: 18px;
-    line-height: 1.9;
-    margin-bottom: 40px;
+    font-size: 17px;
+    line-height: 1.8;
 }
 
 .botoes {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 20px;
 }
 
 .botao-principal,
 .botao-secundario {
-    padding: 17px 25px;
+    padding: 16px 22px;
     text-decoration: none;
     font-size: 15px;
-    font-weight: 600;
     border-radius: 5px;
-    transition: 0.4s;
 }
 
 .botao-principal {
     background-color: #15803d;
     color: white;
-    box-shadow: 0 0 25px #16a34a33;
-    text-align: center;
-}
-
-.botao-principal span {
-    margin-left: 15px;
-    font-size: 20px;
 }
 
 .botao-principal:hover {
     background-color: #16a34a;
-    box-shadow: 0 0 30px #22c55e88;
-    transform: translateY(-5px);
+    transition: 0.5s;
 }
 
 .botao-secundario {
@@ -156,14 +102,14 @@ body {
 
 .botao-secundario:hover {
     background-color: #14251b;
-    border-color: #16a34a;
-    transform: translateY(-5px);
+    transition: 0.5s;
 }
 
 .informacoes {
     display: flex;
-    gap: 55px;
-    margin-top: 80px;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 70px;
 }
 
 .informacoes div {
@@ -178,103 +124,9 @@ body {
 }
 
 .informacoes span {
-    color: #777;
+    color: #888888;
     font-size: 10px;
     letter-spacing: 2px;
-}
-
-.elemento-visual {
-    position: absolute;
-    right: 10%;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 380px;
-    height: 380px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.circulo {
-    position: absolute;
-    border-radius: 50%;
-    border: 1px solid #16a34a55;
-}
-
-.circulo-externo {
-    width: 350px;
-    height: 350px;
-    border-style: dashed;
-    animation: girar 35s linear infinite;
-}
-
-.circulo-medio {
-    width: 270px;
-    height: 270px;
-    box-shadow: 0 0 60px #16a34a22;
-    animation: pulsar 4s ease-in-out infinite;
-}
-
-.circulo-interno {
-    width: 190px;
-    height: 190px;
-    background: radial-gradient(
-        circle,
-        #16a34a55,
-        #14251b 70%
-    );
-    border-color: #16a34a;
-    box-shadow: 0 0 80px #16a34a44;
-}
-
-.sigla {
-    position: relative;
-    z-index: 1;
-    font-size: 90px;
-    font-weight: 800;
-    letter-spacing: -8px;
-}
-
-.sigla span {
-    color: #16a34a;
-}
-
-.texto-visual {
-    position: absolute;
-    bottom: -15px;
-    display: flex;
-    flex-direction: column;
-    text-align: center;
-    gap: 5px;
-    letter-spacing: 4px;
-    font-size: 10px;
-    color: #777;
-}
-
-.texto-visual strong {
-    color: #4ade80;
-    font-size: 13px;
-}
-
-.efeito-luz {
-    position: absolute;
-    width: 500px;
-    height: 500px;
-    background-color: #16a34a;
-    filter: blur(180px);
-    opacity: 0.12;
-    right: 10%;
-    top: 10%;
-}
-
-.numero-fundo {
-    position: absolute;
-    bottom: -150px;
-    right: -30px;
-    font-size: 400px;
-    font-weight: 800;
-    color: #ffffff05;
-    pointer-events: none;
 }
 
 .rodape {
@@ -283,85 +135,10 @@ body {
     padding: 25px 7.5%;
     display: flex;
     justify-content: space-between;
-    gap: 15px;
 }
 
 .rodape p {
-    color: #666;
+    color: #888888;
     font-size: 10px;
     letter-spacing: 2px;
-}
-
-@keyframes girar {
-    from {
-        transform: rotate(0deg);
-    }
-
-    to {
-        transform: rotate(360deg);
-    }
-}
-
-@keyframes pulsar {
-    0%, 100% {
-        box-shadow: 0 0 40px #16a34a22;
-    }
-
-    50% {
-        box-shadow: 0 0 90px #16a34a66;
-    }
-}
-
-@media (max-width: 1000px) {
-
-    .conteudo {
-        width: 100%;
-    }
-
-    .elemento-visual {
-        opacity: 0.25;
-        right: -100px;
-    }
-
-    .conteudo h1 {
-        font-size: 60px;
-    }
-
-}
-
-@media (max-width: 600px) {
-
-    .principal {
-        padding: 70px 7.5%;
-    }
-
-    .conteudo h1 {
-        font-size: 45px;
-        letter-spacing: -2px;
-    }
-
-    .descricao {
-        font-size: 16px;
-    }
-
-    .botoes {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    .informacoes {
-        gap: 25px;
-        margin-top: 55px;
-    }
-
-    .elemento-visual {
-        right: -180px;
-        opacity: 0.15;
-    }
-
-    .rodape {
-        flex-direction: column;
-        text-align: center;
-    }
-
 }
