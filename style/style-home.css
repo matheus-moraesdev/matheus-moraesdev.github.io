@@ -3,7 +3,7 @@
 }
 
 .destaque {
-    color: #287bdb;
+    color: #22c55e;
     font-size: 16px;
     letter-spacing: 2px;
 }
@@ -14,7 +14,7 @@
 }
 
 .secao-sobre h1 span {
-    color: #287bdb;
+    color: #16a34a;
 }
 
 .secao-sobre p {
@@ -26,13 +26,13 @@
 .linha {
     width: 60px;
     height: 4px;
-    background-color: #287bdb;
+    background-color: #16a34a;
     margin-bottom: 35px;
 }
 
 .citacao {
-    background-color: #101a29;
-    border-left: 4px solid #287bdb;
+    background-color: #14251b;
+    border-left: 4px solid #16a34a;
     padding: 30px;
     margin: 40px 0 20px;
     color: #ffffff;
@@ -47,7 +47,7 @@
 }
 
 .autor cite {
-    color: #70aaff;
+    color: #4ade80;
 }
 
 .secao-conhecimentos {
@@ -62,7 +62,7 @@
 .tabela-conhecimentos {
     width: 100%;
     border-collapse: collapse;
-    background-color: #101010;
+    background-color: #101510;
     margin-top: 30px;
 }
 
@@ -75,19 +75,19 @@
 
 .tabela-conhecimentos th,
 .tabela-conhecimentos td {
-    border: 1px solid #1c3555;
+    border: 1px solid #164d2b;
     padding: 22px;
     text-align: left;
     font-size: 17px;
 }
 
 .tabela-conhecimentos thead {
-    background-color: #101a29;
-    color: #70aaff;
+    background-color: #14251b;
+    color: #4ade80;
 }
 
 .tabela-conhecimentos tbody th {
-    color: #70aaff;
+    color: #4ade80;
 }
 
 .tabela-conhecimentos tbody td {
@@ -95,12 +95,12 @@
 }
 
 .tabela-conhecimentos tbody tr:hover {
-    background-color: #142238;
+    background-color: #1a3021;
     transition: 0.4s;
 }
 
 .tabela-conhecimentos tfoot {
-    background-color: #0b0e14;
+    background-color: #0b100d;
     color: #888888;
     font-size: 16px;
 }

@@ -24,7 +24,7 @@ body {
     width: 100%;
     padding: 25px 0;
     background-color: #080808;
-    border-bottom: 1px solid #1c3555;
+    border-bottom: 1px solid #164d2b;
     position: relative;
     z-index: 2;
 }
@@ -43,11 +43,11 @@ body {
 }
 
 .logo span {
-    color: #287bdb;
+    color: #16a34a;
 }
 
 .topo p {
-    color: #70aaff;
+    color: #4ade80;
     font-size: 12px;
     letter-spacing: 3px;
 }
@@ -62,8 +62,8 @@ body {
     background: linear-gradient(
         110deg,
         #080808 0%,
-        #0b0e14 55%,
-        #101a29 100%
+        #0b100d 55%,
+        #14251b 100%
     );
 }
 
@@ -77,10 +77,10 @@ body {
     display: inline-flex;
     align-items: center;
     gap: 12px;
-    color: #70aaff;
+    color: #4ade80;
     font-size: 12px;
     letter-spacing: 3px;
-    border: 1px solid #1c3555;
+    border: 1px solid #164d2b;
     padding: 12px 18px;
     border-radius: 30px;
     margin-bottom: 35px;
@@ -89,9 +89,9 @@ body {
 .ponto {
     width: 8px;
     height: 8px;
-    background-color: #287bdb;
+    background-color: #16a34a;
     border-radius: 50%;
-    box-shadow: 0 0 12px #287bdb;
+    box-shadow: 0 0 12px #16a34a;
 }
 
 .conteudo h1 {
@@ -103,8 +103,8 @@ body {
 }
 
 .conteudo h1 span {
-    color: #287bdb;
-    text-shadow: 0 0 35px #176bce55;
+    color: #16a34a;
+    text-shadow: 0 0 35px #16a34a55;
 }
 
 .descricao {
@@ -132,9 +132,9 @@ body {
 }
 
 .botao-principal {
-    background-color: #176bce;
+    background-color: #15803d;
     color: white;
-    box-shadow: 0 0 25px #176bce33;
+    box-shadow: 0 0 25px #16a34a33;
 }
 
 .botao-principal span {
@@ -143,19 +143,19 @@ body {
 }
 
 .botao-principal:hover {
-    background-color: #287bdb;
-    box-shadow: 0 0 30px #287bdb88;
+    background-color: #16a34a;
+    box-shadow: 0 0 30px #22c55e88;
     transform: translateY(-5px);
 }
 
 .botao-secundario {
     color: white;
-    border: 1px solid #1c3555;
+    border: 1px solid #164d2b;
 }
 
 .botao-secundario:hover {
-    background-color: #101a29;
-    border-color: #287bdb;
+    background-color: #14251b;
+    border-color: #16a34a;
     transform: translateY(-5px);
 }
 
@@ -173,7 +173,7 @@ body {
 
 .informacoes strong {
     font-size: 25px;
-    color: #287bdb;
+    color: #16a34a;
 }
 
 .informacoes span {
@@ -197,7 +197,7 @@ body {
 .circulo {
     position: absolute;
     border-radius: 50%;
-    border: 1px solid #287bdb55;
+    border: 1px solid #16a34a55;
 }
 
 .circulo-externo {
@@ -210,7 +210,7 @@ body {
 .circulo-medio {
     width: 270px;
     height: 270px;
-    box-shadow: 0 0 60px #176bce22;
+    box-shadow: 0 0 60px #16a34a22;
     animation: pulsar 4s ease-in-out infinite;
 }
 
@@ -219,11 +219,11 @@ body {
     height: 190px;
     background: radial-gradient(
         circle,
-        #176bce55,
-        #101a29 70%
+        #16a34a55,
+        #14251b 70%
     );
-    border-color: #287bdb;
-    box-shadow: 0 0 80px #176bce44;
+    border-color: #16a34a;
+    box-shadow: 0 0 80px #16a34a44;
 }
 
 .sigla {
@@ -235,7 +235,7 @@ body {
 }
 
 .sigla span {
-    color: #287bdb;
+    color: #16a34a;
 }
 
 .texto-visual {
@@ -251,7 +251,7 @@ body {
 }
 
 .texto-visual strong {
-    color: #70aaff;
+    color: #4ade80;
     font-size: 13px;
 }
 
@@ -259,7 +259,7 @@ body {
     position: absolute;
     width: 500px;
     height: 500px;
-    background-color: #176bce;
+    background-color: #16a34a;
     filter: blur(180px);
     opacity: 0.12;
     right: 10%;
@@ -278,7 +278,7 @@ body {
 
 .rodape {
     background-color: #080808;
-    border-top: 1px solid #1c3555;
+    border-top: 1px solid #164d2b;
     padding: 25px 7.5%;
     display: flex;
     justify-content: space-between;
@@ -303,11 +303,11 @@ body {
 
 @keyframes pulsar {
     0%, 100% {
-        box-shadow: 0 0 40px #176bce22;
+        box-shadow: 0 0 40px #16a34a22;
     }
 
     50% {
-        box-shadow: 0 0 90px #176bce66;
+        box-shadow: 0 0 90px #16a34a66;
     }
 }
 

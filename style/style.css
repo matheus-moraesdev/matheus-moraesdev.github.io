@@ -12,7 +12,7 @@ body {
 
 .cabecalho {
     background-color: #0c0c0c;
-    border-bottom: 1px solid #1c3555;
+    border-bottom: 1px solid #164d2b;
     padding: 15px 0;
 }
 
@@ -28,7 +28,7 @@ body {
 }
 
 .logo span {
-    color: #287bdb;
+    color: #16a34a;
 }
 
 .menu {
@@ -44,14 +44,14 @@ body {
 }
 
 .menu a:hover {
-    color: #287bdb;
+    color: #22c55e;
     transition: 0.3s;
     text-decoration: underline;
 }
 
 .apresentacao {
     padding: 70px 0;
-    background-color: #0b0e14;
+    background-color: #0b100d;
 }
 
 .apresentacao .container {
@@ -65,7 +65,7 @@ body {
 }
 
 .destaque {
-    color: #287bdb;
+    color: #22c55e;
     font-size: 13px;
     letter-spacing: 2px;
 }
@@ -76,7 +76,7 @@ body {
 }
 
 .texto-apresentacao h1 span {
-    color: #287bdb;
+    color: #16a34a;
 }
 
 .texto-apresentacao h2 {
@@ -94,10 +94,10 @@ body {
 .foto {
     width: 280px;
     height: 350px;
-    border: 2px solid #1c3555;
+    border: 2px solid #164d2b;
     border-radius: 10px;
     overflow: hidden;
-    margin-right: 80px ;
+    margin-right: 80px;
 }
 
 .foto img {
@@ -106,10 +106,10 @@ body {
     object-fit: cover;
 }
 
-.foto:hover{
+.foto:hover {
     transform: scale(1.08);
     transition: 0.5s;
-    border: #287bdb 3px solid;
+    border: #16a34a 3px solid;
 }
 
 .interesses {
@@ -124,13 +124,13 @@ body {
 .linha {
     width: 50px;
     height: 3px;
-    background-color: #287bdb;
+    background-color: #16a34a;
     margin-bottom: 30px;
 }
 
 .interesse {
-    background-color: #101010;
-    border-left: 3px solid #287bdb;
+    background-color: #101510;
+    border-left: 3px solid #16a34a;
     padding: 20px;
     margin-bottom: 20px;
 }
@@ -145,7 +145,7 @@ body {
 }
 
 .tecnologias {
-    background-color: #0b0e14;
+    background-color: #0b100d;
     padding: 50px 0;
 }
 
@@ -158,21 +158,21 @@ body {
 }
 
 .lista li {
-    background-color: #101a29;
-    border: 1px solid #1c3555;
-    color: #70aaff;
+    background-color: #14251b;
+    border: 1px solid #164d2b;
+    color: #4ade80;
     padding: 12px 20px;
 }
 
 .rodape {
     background-color: #080808;
-    border-top: 1px solid #1c3555;
+    border-top: 1px solid #164d2b;
     padding: 30px 0;
     text-align: center;
 }
 
 .rodape h2 span {
-    color: #287bdb;
+    color: #16a34a;
 }
 
 .rodape p {
@@ -185,7 +185,7 @@ body {
 }
 
 .rodape a {
-    color: #70aaff;
+    color: #4ade80;
     text-decoration: none;
     margin: 0 10px;
 }
@@ -201,7 +201,7 @@ body {
     margin-top: 30px;
 }
 
-.interesse:hover{
+.interesse:hover {
     transition: 0.5s;
     transform: translateY(-8%);
 }

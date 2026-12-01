@@ -1,11 +1,10 @@
-
 .secao-projetos {
     padding: 70px 0;
     text-align: center;
 }
 
 .secao-projetos .destaque {
-    color: #287bdb;
+    color: #22c55e;
     font-size: 14px;
     letter-spacing: 3px;
     font-weight: bold;
@@ -18,7 +17,7 @@
 }
 
 .secao-projetos h1 span {
-    color: #287bdb;
+    color: #16a34a;
 }
 
 .descricao-projetos {
@@ -37,8 +36,8 @@
 }
 
 .projeto-card {
-    background-color: #101722;
-    border: 1px solid #263b56;
+    background-color: #101510;
+    border: 1px solid #164d2b;
     width: 40%;
     padding: 20px;
     text-align: left;
@@ -48,11 +47,11 @@
     width: 100%;
     height: 180px;
     object-fit: cover;
-    border: 1px solid #263b56;
+    border: 1px solid #164d2b;
 }
 
 .projeto-card h3 {
-    color: #70aaff;
+    color: #4ade80;
     font-size: 22px;
     margin: 20px 0 10px;
 }
@@ -72,17 +71,17 @@
 }
 
 .tecnologias-projeto li {
-    background-color: #192b43;
-    color: #70aaff;
+    background-color: #14251b;
+    color: #4ade80;
     padding: 7px 12px;
     font-size: 13px;
 }
 
 .projeto-card a {
     display: inline-block;
-    color: #70aaff;
+    color: #4ade80;
     text-decoration: none;
-    border-bottom: 1px solid #287bdb;
+    border-bottom: 1px solid #16a34a;
     padding-bottom: 5px;
 }
 
@@ -92,8 +91,8 @@
 }
 
 .github {
-    background-color: #101722;
-    border: 1px solid #263b56;
+    background-color: #101510;
+    border: 1px solid #164d2b;
     text-align: center;
     padding: 45px 20px;
     margin: 30px 0 70px;
@@ -111,7 +110,7 @@
 
 .github a {
     display: inline-block;
-    background-color: #1c5da8;
+    background-color: #15803d;
     color: white;
     text-decoration: none;
     padding: 12px 25px;
@@ -119,6 +118,6 @@
 }
 
 .github a:hover {
-    background-color: #287bdb;
+    background-color: #16a34a;
     transition: 0.5s;
 }
