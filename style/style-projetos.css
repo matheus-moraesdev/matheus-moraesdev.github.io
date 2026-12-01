@@ -8,6 +8,10 @@
     margin-bottom: 35px;
 }
 
+.secao span{
+    color: #287bdb;
+}
+
 .projeto-card {
     background-color: #101a29;
     border: 1px solid #1c3555;
@@ -32,6 +36,7 @@
 
 .projeto-card:hover {
     border-color: #287bdb;
+    transition: 0.5s;
 }
 
 .projeto-card details {
@@ -53,6 +58,15 @@
 
 .projeto-card li {
     color: #bdbdbd;
+}
+
+.projeto-card a{
+    color: #bdbdbd;
+}
+
+.projeto-card a:hover{
+    color: #70aaff;
+    transition: 0.5s; 
 }
 
 .codigo {
