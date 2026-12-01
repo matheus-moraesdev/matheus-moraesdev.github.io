@@ -109,6 +109,7 @@ body {
 .foto:hover{
     transform: scale(1.08);
     transition: 0.5s;
+    border: #287bdb 3px solid;
 }
 
 .interesses {
